@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h2 class="logo">MY PORTFOLIO</h2>
+  <button id="modeBtn">🌙 Dark Mode</button>
+</nav>
+
+<section class="hero">
+  <h1>Hi, I'm <span>Kiruthika</span></h1>
+  <p>ECE Student | Tech Enthusiast | Future Ruler</p>
+  <button onclick="greet()">welcome✌️</button>
+</section>
+
+<section id="education">
+  <h2>Objective</h2>
+  <p>
+    I am a 3rd-year <b>Electronics and Communication Engineering</b> student interested in
+    hardware & software research. I love learning new technologies and building projects.
+  </p>
+
+  <h2>Education</h2>
+
+  <table border="3">
+    <tr>
+      <th>Course</th><th>Institute</th><th>Year</th><th>Status</th><th>Percentage</th>
+    </tr>
+
+    <tr>
+      <td>BE (ECE)</td>
+      <td>Karpagam Academy of Higher Education, Coimbatore</td>
+      <td>2023 – 2027</td>
+      <td>Pursuing</td>
+      <td>84.5%</td>
+    </tr>
+
+    <tr>
+      <td>HSE</td>
+      <td>RGM Higher Secondary School – State Board</td>
+      <td>2023</td>
+      <td>Completed</td>
+      <td>82.3%</td>
+    </tr>
+
+    <tr>
+      <td>SSLC</td>
+      <td>RGM Higher Secondary School – State Board</td>
+      <td>2021</td>
+      <td>All Pass (COVID-19)</td>
+      <td>—</td>
+    </tr>
+  </table>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="bar"><p>HTML</p><div class="progress" style="--w:90%"></div></div>
+  <div class="bar"><p>CSS</p><div class="progress" style="--w:80%"></div></div>
+  <div class="bar"><p>JavaScript</p><div class="progress" style="--w:70%"></div></div>
+  <div class="bar"><p>Java</p><div class="progress" style="--w:90%"></div></div>
+  <div class="bar"><p>C++</p><div class="progress" style="--w:95%"></div></div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card" onclick="openCard(this)">
+    <h3>Ambulance Traffic Control System</h3>
+    <p class="hide">GPS based smart signal system</p>
+  </div>
+
+  <div class="card" onclick="openCard(this)">
+    <h3>Portfolio Website</h3>
+    <p class="hide">Interactive personal website</p>
+  </div>
+</section>
+
+<section>
+  <h2>Achievements</h2>
+  <ul>
+    <li>Winner — <b>Uyir Hackathon</b>, Coimbatore Govt — Feb 2025</li>
+  </ul>
+
+  <h2>Internship</h2>
+  <ul>
+    <li>BSNL — 2 Weeks</li>
+    <li>Cloudmation (IoT & Embedded Systems) — 1 Month</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  
+  <p><b>Email:</b> kiruthika38200@gmail.com</p>
+  <p><b>Phone:</b> 934526345</p>
+  <p><b>Location:</b> Coimbatore, India</p>
+
+  <form onsubmit="return validate()">
+    <input id="name" placeholder="Name"><br>
+    <input id="email" placeholder="Email"><br>
+    <textarea id="msg" placeholder="Message"></textarea><br>
+    <button>Send</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

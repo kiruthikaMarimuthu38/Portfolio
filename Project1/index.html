@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+
+      background-image:url("https://images.unsplash.com/photo-1529101091764-c3526daf38fe");
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+
+      color:white;
+      font-family:Arial;
+      text-shadow:1px 1px 4px black;
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.45);
+    }
+
+    .content{
+      position:relative;
+      z-index:1;
+      text-align:center;
+    }
+
+    h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    p{
+      font-size:18px;
+      margin-bottom:20px;
+    }
+
+    button{
+      padding:12px 28px;
+      font-size:18px;
+      border:none;
+      border-radius:25px;
+      cursor:pointer;
+      background:white;
+      color:#6a5af9;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="content">
+    <h1>Hello Friend</h1>
+    <p>Welcome to Know better about me...</p>
+
+    <button onclick="openPage()">Hey🙈I am Hiding here</button>
+  </div>
+
+  <script>
+    function openPage(){
+      window.location.href = "portfolio.html";
+    }
+  </script>
+
+</body>
+</html>
